@@ -42,7 +42,7 @@
         <dingtalk.version>1.0.1</dingtalk.version>
         <spring-cloud-starter-netflix-hystrix.version>2.2.9.RELEASE</spring-cloud-starter-netflix-hystrix.version>
         <sentry.version>5.1.2</sentry.version>
-        <guava.version>31.0.1-jre</guava.version>
+        <guava.version>33.7.2-jre</guava.version>
         <apache-commons.version>3.12.0</apache-commons.version>
         <junit.version>4.13.2</junit.version>
         <mapstruct.version>1.4.2.Final</mapstruct.version>
